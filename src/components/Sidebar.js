@@ -48,8 +48,8 @@ export default function Sidebar({ activePage, onNavigate }) {
 
       <div style={styles.footer}>
         <div style={styles.userBadge}>
-          <div style={styles.avatar}>Dr</div>
-          <div style={styles.userName}>Dr. García López</div>
+          <div style={styles.avatar}>PLG</div>
+          <div style={styles.userName}>Pau López Guardiola</div>
         </div>
       </div>
     </nav>
