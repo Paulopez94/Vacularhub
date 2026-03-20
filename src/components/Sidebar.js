@@ -21,7 +21,7 @@ export default function Sidebar({ activePage, onNavigate }) {
   return (
     <nav style={styles.sidebar}>
       <div style={styles.logo}>
-        <div style={styles.logoMark}>VascularHub</div>
+        <div style={styles.logoMark}>The Vascular Access Corner</div>
         <div style={styles.logoSub}>Acceso Vascular</div>
       </div>
 
@@ -48,8 +48,8 @@ export default function Sidebar({ activePage, onNavigate }) {
 
       <div style={styles.footer}>
         <div style={styles.userBadge}>
-          <div style={styles.avatar}>PLG</div>
-          <div style={styles.userName}>Pau López Guardiola</div>
+          <div style={styles.avatar}>Dr</div>
+          <div style={styles.userName}>Dr. García López</div>
         </div>
       </div>
     </nav>

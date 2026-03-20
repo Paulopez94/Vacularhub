@@ -12,8 +12,8 @@ export default function HomePage({ onNavigate }) {
     <div>
       <div style={styles.hero}>
         <div style={styles.eyebrow}>Plataforma de conocimiento clínico</div>
-        <div style={styles.heroTitle}>Acceso Vascular<br />basado en evidencia</div>
-        <div style={styles.heroSub}>Repositorio de conocimiento especializado en acceso vascular.</div>
+        <div style={styles.heroTitle}>The Vascular Access Corner</div>
+        <div style={styles.heroSub}>Repositorio de conocimiento especializado: catéteres venosos, PICC, acceso arterial, dispositivos implantables y complicaciones.</div>
       </div>
 
       <div style={styles.statsRow}>
