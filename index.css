@@ -1,0 +1,25 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --navy: #0a1628;
+  --navy-mid: #152340;
+  --teal: #1a8fa0;
+  --teal-hover: #147a8a;
+  --teal-light: #e0f4f7;
+  --accent: #c8a96e;
+  --text: #1a2030;
+  --text-muted: #5a6478;
+  --border: rgba(26, 143, 160, 0.2);
+  --surface: #f8fafb;
+  --white: #ffffff;
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--white);
+}
+
+button { cursor: pointer; font-family: 'DM Sans', sans-serif; }
+input, select, textarea { font-family: 'DM Sans', sans-serif; }
